@@ -1,0 +1,32 @@
+# Credentials & Environment
+kaggle.json
+.env
+.env.*
+!.env.example
+
+# Datasets & Training Outputs
+datasets/
+runs/
+
+# Model Weights & Exports
+*.pt
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
